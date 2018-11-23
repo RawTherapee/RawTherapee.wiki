@@ -1,4 +1,4 @@
-## Welcome to the RawTherapee wiki!
+## Welcome to the RawTherapee developers wiki!
 
 To the right side you will find some interesting and useful information for working on the development of RT.
 
